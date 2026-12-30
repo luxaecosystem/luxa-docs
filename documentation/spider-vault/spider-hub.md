@@ -1,0 +1,22 @@
+# Spider Hub (DEX, Perps & Portfolio)
+
+**Spider Hub** ([hub.spidervault.app](https://hub.spidervault.app)) is the unified multichain trading terminal, portfolio dashboard, perpetuals interface, and service status monitor built on Next.js Edge and Cloudflare Pages.
+
+## Modules
+
+| Module | Live URL | Capabilities |
+| :--- | :--- | :--- |
+| **Swap & Markets** | [hub.spidervault.app](https://hub.spidervault.app) | Live charts, cross-chain swaps (Cosmos IBC, Circle CCTP, EVM), Arbitrum markets (`ARB/USDC`, `ARB/ETH`) |
+| **Perpetuals** | [hub.spidervault.app/perps](https://hub.spidervault.app/perps) | On-chain perpetuals interface with live order books & funding rates |
+| **dYdX Terminal** | [hub.spidervault.app/dydx](https://hub.spidervault.app/dydx) | Dedicated dYdX v4 perpetuals view |
+| **Portfolio & Staking** | [hub.spidervault.app/portfolio](https://hub.spidervault.app/portfolio) | Multichain portfolio tracking, staking allocations, and IBC balances |
+| **Multisig** | [hub.spidervault.app/multisig](https://hub.spidervault.app/multisig) | Multi-signature account management |
+| **Network Status** | [hub.spidervault.app/status](https://hub.spidervault.app/status) | Live RPC/REST/service health checks |
+
+## Technical Highlights
+
+- **Keplr / MetaMask / Spider Vault Grouped Table:** When viewing **All** chains, balances with the same symbol (`USDC`, `ATOM`, `LUXA`) automatically aggregate across Cosmos and EVM networks. Clicking a row expands per-chain native and `[IBC]` balances with real chain icons and `< $0.01` formatting.
+- **IBC v10 Native Resolution:** Queries `/ibc/apps/transfer/v1/denoms/{hash}` first with fallback to legacy `/denom_traces/{hash}`, supporting Cosmos Hub, Neutron, Osmosis, Noble, Akash, dYdX Chain, and more.
+- **Arbitrum One `Multicall3` Scanner:** Scans Skip Go's ERC-20 catalog on Arbitrum (`42161`) in chunks with automatic fallback to core assets (`USDC`, `USDC.E`, `USDT`, `ARB`, `WETH`, `WBTC`).
+- **Cloudflare Subrequest Resilience:** Batches Cosmos balance calls in groups of **2 chains per Worker invocation** and pre-maps canonical Osmosis, Neutron, Cosmos Hub, and dYdX IBC denoms so no balance is silently dropped under Edge subrequest limits.
+- **Live Multichain Endpoint:** `POST https://hub.spidervault.app/api/multichain` accepts `{ addresses, evmAddress, btcAddress }` and returns structured balances, staking delegations, rewards, and APR estimates.
