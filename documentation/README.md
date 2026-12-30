@@ -1,5 +1,7 @@
 # Welcome to LUXA Ecosystem
 
+![LUXA Ecosystem Banner](.gitbook/assets/luxa-hero.webp)
+
 ![LUXA Ecosystem](https://raw.githubusercontent.com/luxaecosystem/luxa-logo/main/logos/LUXA_ECOSYSTEM.png)
 
 **Sovereign Layer-1 Architecture. Unified Multichain Infrastructure. True Self-Custody.**
