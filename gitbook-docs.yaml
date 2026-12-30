@@ -1,0 +1,39 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+
+site:
+  title: LUXA Ecosystem Docs
+  structure:
+    - type: section
+      key: section-docs
+      title: Documentation
+      path: docs
+      default: true
+      children:
+        - type: space
+          key: space-documentation
+          title: LUXA Ecosystem
+          path: documentation
+          default: true
+          content:
+            directory: ./documentation
+    - type: external-link
+      key: link-spider-vault
+      title: Spider Vault
+      url: https://spidervault.app
+    - type: external-link
+      key: link-spider-hub
+      title: Spider Hub
+      url: https://hub.spidervault.app
+    - type: external-link
+      key: link-spider-scan
+      title: Spider Scan
+      url: https://scan.spidervault.app
+    - type: external-link
+      key: link-spider-api
+      title: Spider API
+      url: https://api.spidervault.app
+    - type: external-link
+      key: link-github
+      title: GitHub
+      url: https://github.com/luxaecosystem
