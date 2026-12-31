@@ -21,7 +21,7 @@ Every product below is live in production:
 | **LUXA Ecosystem** | [luxaecosystem.xyz](https://luxaecosystem.xyz) | Official Layer-1 portal, genesis file & verification |
 | **Spider Vault** | [spidervault.app](https://spidervault.app) | Non-custodial wallet for Cosmos IBC, EVM & Bitcoin |
 | **Spider Hub** | [hub.spidervault.app](https://hub.spidervault.app) | Multichain swap terminal, perpetuals, portfolio & status |
-| **Spider Perps** | [hub.spidervault.app/perps](https://hub.spidervault.app/perps) | On-chain perpetuals interface with live order books |
+| **Spider Perps** | [perps.spidervault.app](https://perps.spidervault.app) | On-chain perpetuals interface with live order books |
 | **Spider Portfolio** | [hub.spidervault.app/portfolio](https://hub.spidervault.app/portfolio) | Multichain portfolio & staking dashboard |
 | **Spider Status** | [hub.spidervault.app/status](https://hub.spidervault.app/status) | Live network and service health monitor |
 | **Spider Scan** | [scan.spidervault.app](https://scan.spidervault.app) | 40+ mainnet block explorer & Scalar-style Chain Info |

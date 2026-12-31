@@ -7,7 +7,7 @@
 | Module | Live URL | Capabilities |
 | :--- | :--- | :--- |
 | **Swap & Markets** | [hub.spidervault.app](https://hub.spidervault.app) | Live charts, cross-chain swaps (Cosmos IBC, Circle CCTP, EVM), Arbitrum markets (`ARB/USDC`, `ARB/ETH`) |
-| **Perpetuals** | [hub.spidervault.app/perps](https://hub.spidervault.app/perps) | On-chain perpetuals interface with live order books & funding rates |
+| **Perpetuals** | [perps.spidervault.app](https://perps.spidervault.app) | On-chain perpetuals interface with live order books & funding rates |
 | **dYdX Terminal** | [hub.spidervault.app/dydx](https://hub.spidervault.app/dydx) | Dedicated dYdX v4 perpetuals view |
 | **Portfolio & Staking** | [hub.spidervault.app/portfolio](https://hub.spidervault.app/portfolio) | Multichain portfolio tracking, staking allocations, and IBC balances |
 | **Multisig** | [hub.spidervault.app/multisig](https://hub.spidervault.app/multisig) | Multi-signature account management |
