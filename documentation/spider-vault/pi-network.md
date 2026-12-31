@@ -38,9 +38,15 @@ Pi Network support is implemented in pure JavaScript (`libs/pi-core.js`) with ze
 - **Overview & Receive:** Live `PI` balance, reserve breakdown, and `G...` Receive QR code.
 - **Send PI:** Client-side Stellar V1 XDR transaction builder supporting **`Payment`**, automatic **`CreateAccount`** detection when funding a new address (`≥ 0.98 PI`), **`MemoText`**, and dynamic fee stats from Horizon.
 - **Activity & Explorer Links:** Reads recent payments/transactions and links directly to `scan.spidervault.app/pi/tx/{hash}`.
-- **Provider Exposure:** `getKey` exposes `piAddress` so **Spider Hub** can read balances and history automatically.
+- **Provider Exposure & Spider Hub Overview:** `getKey` exposes `piAddress` so **Spider Hub** automatically renders a dedicated **`Pi Network`** card with live `PI` balance, USD/EUR value (via `/api/oracle`), reserve status, and **Receive PI / Send PI** modals.
 
-Available for **Chrome**, **Edge**, and **Firefox** (`v2.0.9`).
+### Honest Swap & Liquidity Posture
+
+In **Spider Vault** and **Spider Hub**, Pi Network currently supports **Send, Receive, Account Activation (`CreateAccount ≥ 0.98 PI`), and On-Chain Exploration** — **direct instant swaps are not yet enabled**.
+
+We verified across instant-swap aggregators (`Skip Go`, `LI.FI`, `THORChain`, `Maya`, `SideShift`, `ChangeNOW`, `SimpleSwap`, and `StealthEX`) that none currently offer live crypto-to-crypto `pi-mainnet` swap liquidity. To convert `PI` to or from assets like `USDT`/`ETH`/`USDC`, users can send `PI` to a KYB-verified exchange such as **Gate.io**, **OKX**, **Bitget**, or **MEXC** — and Spider Vault clearly communicates this inside the app rather than advertising unavailable swap routes.
+
+Available for **Chrome**, **Edge**, and **Firefox**.
 
 ---
 

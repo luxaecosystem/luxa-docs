@@ -1,21 +1,23 @@
 # Spider Vault Wallet
 
-**Spider Vault** ([spidervault.app](https://spidervault.app)) is a non-custodial multichain wallet engineered for **Cosmos IBC**, **EVM**, **Bitcoin Native SegWit (`bc1q...`)**, and **Pi Network (`G...`)**.
+**Spider Vault** ([spidervault.app](https://spidervault.app)) is a non-custodial multichain wallet that evolved from **Cosmos IBC** into a single unified vault for **Cosmos (`200+` chains)**, **EVM**, **Bitcoin Native SegWit (`bc1q...`)**, **THORChain (`thor1...`)**, and **Pi Network (`G...`)** — using one encrypted seed phrase across all networks.
 
 - **Portal:** [spidervault.app](https://spidervault.app)
 - **Downloads:** [spidervault.app/get](https://spidervault.app/get) · [GitHub Releases](https://github.com/luxaecosystem/Spider-Vault)
-- **Platforms:** Chrome, Edge, Firefox (`v2.0.9`), and Android (`v2.0.6`).
+- **Platforms:** Chrome, Edge, Firefox (published `v2.0.9`; security hardening rolling out via `v2.0.13`), and Android (`v2.0.6`).
 
-## Supported Ecosystems
+## One Wallet, Multiple Networks
 
 - **Cosmos IBC:** Core mainnets (`LUXA L1` pinned at top, Cosmos Hub, Osmosis, Noble, Neutron, Celestia, Akash, Injective, Kava, dYdX Chain, Secret Network, GenesisL1, and more) plus **200+ Cosmos Directory** chains and an **`All Chains (incl. Unlisted)`** toggle.
-- **EVM:** Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, and Avalanche.
+- **EVM (`ETH · Arbitrum · Base · OP`):** One `0x...` address across Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, and Avalanche.
 - **Bitcoin:** Native SegWit (`bc1q...`).
+- **THORChain:** Native `RUNE` (`thor1...`, coin type `931`).
 - **Pi Network (`PI`):** Pure-JS RFC 8032 `Ed25519` + `SLIP-0010` (`m/44'/314159'/0'`), live balance/reserve in **Overview**, Receive QR, `Payment` / `CreateAccount` / `MemoText` sending, and history links to `scan.spidervault.app/pi/tx/...`. See [Pi Network Integration](pi-network.md).
 
 ## Security Architecture
 
 - **Client-Side Encryption:** Recovery phrases and private keys are encrypted locally with **AES-256-GCM** using **PBKDF2 (210,000 iterations)**.
+- **Strict Address Isolation:** Non-Cosmos prefixes (`0x`, `G`, `bc1`, `bc`) are strictly blocked from Cosmos Bech32 conversion so every ecosystem always displays and uses its genuine native address (`evmAddress`, `piAddress`, `btcAddress`).
 - **Zero Custody / Zero Tracking:** Private keys never leave your device, with zero telemetry or behavioral tracking.
 - **Transparent Posture:** Read our honest audit status and disclosure policy at [spidervault.app/security](https://spidervault.app/security).
 

@@ -19,8 +19,11 @@
 - **IBC v10 Native Resolution:** Queries `/ibc/apps/transfer/v1/denoms/{hash}` first with fallback to legacy `/denom_traces/{hash}`, supporting Cosmos Hub, Neutron, Osmosis, Noble, Akash, dYdX Chain, and more.
 - **Arbitrum One `Multicall3` Scanner:** Scans Skip Go's ERC-20 catalog on Arbitrum (`42161`) in chunks with automatic fallback to core assets (`USDC`, `USDC.E`, `USDT`, `ARB`, `WETH`, `WBTC`).
 - **Cloudflare Subrequest Resilience:** Batches Cosmos balance calls in groups of **2 chains per Worker invocation** and pre-maps canonical Osmosis, Neutron, Cosmos Hub, and dYdX IBC denoms so no balance is silently dropped under Edge subrequest limits.
+- **Smart Pi Network Overview:** When a connected wallet holds a `G...` Pi address, Spider Hub automatically detects it, shows live `PI` balance, USD/EUR valuation (via `/api/oracle` with CoinGecko + DefiLlama fallback), reserve status, and **Send PI / Receive PI** actions. Unlisted swap assets (like `PI`) transparently guide users instead of showing broken routes.
+- **Standalone Perps Subdomain:** [perps.spidervault.app](https://perps.spidervault.app) hosts the dedicated perpetuals terminal with clean navigation back to **Spider Hub**, and **Alerts** require both a connected wallet and verified Google sign-in.
+- **Multi-Source Pricing & Status Health:** `/api/market-cg/[id]` and `/api/status` automatically fall back across **CoinGecko → stale cache → CoinPaprika + DefiLlama**, eliminating Cloudflare Edge `429` false outages.
 - **Live Multichain Endpoint:** `POST https://hub.spidervault.app/api/multichain` accepts `{ addresses, evmAddress, btcAddress, piAddress }` and returns structured balances, staking delegations, rewards, and APR estimates.
 - **Edge Proxies:**
   - `GET/POST /api/pi/*` — strict CORS-enabled proxy to Pi Network Horizon `28.0.1` (`api.mainnet.minepi.com`).
   - `GET /api/market-oi?symbol=` — live aggregated USD Perps Open Interest from **Hyperliquid** and **OKX**.
-  - `GET /api/market-cg/{id}?mode=` — Edge-cached CoinGecko proxy (`detail`, `price`, `chart`) preventing browser `429` rate limits.
+  - `GET /api/market-cg/{id}?mode=` — Edge-cached CoinGecko proxy (`detail`, `price`, `chart`) with CoinPaprika + DefiLlama fallback.
