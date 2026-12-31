@@ -2,6 +2,26 @@
 
 **Spider Hub** ([hub.spidervault.app](https://hub.spidervault.app)) is the unified multichain trading terminal, portfolio dashboard, perpetuals interface, and service status monitor built on Next.js Edge and Cloudflare Pages.
 
+## Professional Swap Terminal (Everything in One Screen)
+
+![Spider Hub professional swap terminal showing ATOM/USDC chart, live markets, S&P 500 Macro Pulse, and Skip Go routing](../.gitbook/assets/spider-hub-swap-terminal.jpg)
+
+Spider Hub brings a **full trading-desk layout** directly to non-custodial cross-chain swaps — no jumping between block explorers, price charts, and aggregator tabs:
+
+- **Left — Live Markets Sidebar:** Filter across **`All`**, **`Skip Go`**, **`THORChain`**, and **`LI.FI`** routes with live USD prices, 24h changes, and transparent fee tags (`0.15%` Skip Go).
+- **Center — Pro Candlestick Chart:** Timeframes from **`1m` to `1M`**, drawing tools, snapshot button, and built-in technical indicators (**`MA`**, **`EMA`**, **`BOLL`**, **`SAR`**, **`VOL`**, **`MACD`**, **`RSI`**, **`KDJ`**).
+- **Right — Instant Swap & Trade Ticket:** Live wallet balance with **`MAX`**, customizable slippage (**`0.5%` / `1%` / `2%`**), automatic **Best Route** selection, and clear transparent **Spider Hub Fee (`0.15%`)** before signing.
+- **Top Bar — Macro Pulse & Multichain Wallet:** Live **`S&P 500 (^GSPC)`** badge linking directly to **`perps.spidervault.app/?coin=xyz:SP500`**, currency switcher, and connected wallet display.
+
+## Live On-Chain Transactions Feed
+
+![Spider Hub live on-chain transactions tape with Buy, Sell, and Spider Hub filters](../.gitbook/assets/spider-hub-live-transactions.png)
+
+Below every market sits a real-time **`On-Chain + Live`** transaction tape showing verified swaps as they hit the blockchain:
+
+- **Instant Filters:** Search by transaction ID or amount and toggle **`All`**, **`Buy`**, **`Sell`**, or **`Spider Hub`** (highlighting swaps routed through Spider Hub).
+- **Full Transparency:** Displays exact **Date/Time**, **Side**, **Price (`USD` & quote)**, **Token Amount**, **Total (`USD`)**, and clickable **Block/TXN reference** jumping straight into **Spider Scan**.
+
 ## Modules
 
 | Module | Live URL | Capabilities |

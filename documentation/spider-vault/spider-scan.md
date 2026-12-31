@@ -1,6 +1,18 @@
 # Spider Scan (41-Chain Explorer)
 
-**Spider Scan** ([scan.spidervault.app](https://scan.spidervault.app)) is an open, fast, multi-chain block explorer covering **41 mainnets** (40 Cosmos IBC chains + **Pi Network**) and testnets.
+**Spider Scan** ([scan.spidervault.app](https://scan.spidervault.app)) is an open, fast, multi-chain block explorer covering **41 mainnets** (40 Cosmos IBC chains + **Pi Network**) and testnets — engineered with live market telemetry, deep transaction decoding, and Supabase-synced Watchlist tracking.
+
+![Spider Scan 41-mainnet overview with live 24h price chart, staking ratio, validators, and Watchlist](../.gitbook/assets/spider-scan-overview.jpg)
+
+## Deep Transaction Inspector
+
+![Spider Scan transaction detail view showing status, block height, gas usage, timestamp, and decoded IBC MsgTransfer JSON](../.gitbook/assets/spider-scan-tx-detail.jpg)
+
+Every transaction opens a clean, instant inspector built for both everyday users and validators/developers:
+
+- **At-a-Glance KPIs:** **`STATUS`** (`Success` / error code), **`BLOCK`** height, **`GAS USED / WANTED`** with utilization percentage, and **`TIME`** (both relative e.g. `2h 34m ago` and exact **UTC** timestamp).
+- **One-Click Copy Hash** and full **decoded message payloads** (e.g., `/ibc.applications.transfer.v1.MsgTransfer` showing `source_channel`, `denom`, `amount`, `sender`, `receiver`, and full CosmWasm/Skip memo JSON).
+- **Seamless Ecosystem Integration:** Every swap inside **Spider Vault Wallet** and **Spider Hub** links directly to its exact verified transaction on Spider Scan.
 
 ## Key Features
 
