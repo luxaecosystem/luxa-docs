@@ -16,7 +16,8 @@ Spider Vault started inside the **Cosmos IBC** ecosystem and expanded into a sin
 - **EVM Layer-1 & Layer-2:** Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, and Avalanche.
 - **Bitcoin & THORChain:** Native SegWit (`bc1q...`) and cross-chain `RUNE` (`thor1...`).
 - **Pi Network (`pi-mainnet`):** Full client-side `Ed25519` / `SLIP-0010` wallet integration (`G...`), live Horizon proxy, and **41st mainnet** on Spider Scan — making Spider Vault one of the most versatile self-custodial wallets connecting Cosmos, EVM, Bitcoin, and Pi Network in one place.
-- **On-Chain Perpetuals:** Dedicated **`perps.spidervault.app`** terminal (Hyperliquid) and **dYdX v4** access connected directly to the same wallet.
+- **Scan To Pay (QR & WalletConnect v2):** Desktop-first 3-layer QR scanner (**DOM · Screen Capture · `Ctrl+V`**) with built-in **WalletConnect v2** — pay Coinbase Commerce, Porkbun, and 480+ dApps directly from Chrome, Edge, or Firefox without a phone or webcam.
+- **On-Chain Crypto & TradFi Perpetuals:** Dedicated **`perps.spidervault.app`** terminal (**242** markets including **S&P 500 `50x`**, **Nasdaq 100 `30x`**, **Nvidia**, **Tesla**, **Gold**, **Silver**, **Crude Oil** via Hyperliquid HIP-3) plus **dYdX v4** connected directly to the same wallet.
 
 {% hint style="warning" %}
 Always verify official domains at [luxaecosystem.xyz/official-verification.html](https://luxaecosystem.xyz/official-verification.html). The LUXA / Spider Vault team will **never** ask for your seed phrase or private keys, and will never DM you first with offers.

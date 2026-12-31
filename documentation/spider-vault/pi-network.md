@@ -29,7 +29,9 @@
 
 ---
 
-## Spider Vault Wallet (`v2.0.9`)
+## Spider Vault Wallet (`v2.1.6`)
+
+![PI on Pi Network inside Spider Vault Wallet](../.gitbook/assets/pi-network-wallet.png)
 
 Pi Network support is implemented in pure JavaScript (`libs/pi-core.js`) with zero external runtime dependencies and without modifying the existing CosmJS bundle:
 

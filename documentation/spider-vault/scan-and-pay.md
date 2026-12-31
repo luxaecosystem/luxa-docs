@@ -1,8 +1,12 @@
 # Scan & Pay (QR & WalletConnect v2)
 
-**Scan & Pay** in **Spider Vault (`v2.1.0`)** brings desktop-first multichain QR scanning and **WalletConnect v2** payments directly into your browser extension (**Chrome, Edge, and Firefox**) — **no smartphone and no webcam required**.
+**Scan & Pay** in **Spider Vault (`v2.1.6`)** brings desktop-first multichain QR scanning and **WalletConnect v2** payments directly into your browser extension (**Chrome, Edge, and Firefox**) — **no smartphone and no webcam required**.
 
-Instead of picking up your phone every time a checkout page shows a QR code (such as Coinbase Commerce, Porkbun, or DeFi dApps), open Spider Vault on the same tab and click **`Scan Current Tab`** to read and pay in seconds.
+![Spider Vault Scan To Pay modal (v2.1.6)](../.gitbook/assets/scan-to-pay-modal.png)
+
+Instead of picking up your phone every time a checkout page shows a QR code (such as **Coinbase Commerce**, **Porkbun**, or DeFi dApps), open Spider Vault on the same tab (or **Side Panel**) and click **`Scan Current Tab`** — or the quick **Scan QR icon** in the header — to read and pay in seconds.
+
+> **Production tested:** Verified live against **Coinbase Commerce / Porkbun** WalletConnect v2 checkout sessions directly from the Chrome Side Panel — reading the real `0x...` address and on-chain `USDC` balance automatically.
 
 ---
 
