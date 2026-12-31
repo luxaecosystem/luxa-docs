@@ -19,4 +19,8 @@
 - **IBC v10 Native Resolution:** Queries `/ibc/apps/transfer/v1/denoms/{hash}` first with fallback to legacy `/denom_traces/{hash}`, supporting Cosmos Hub, Neutron, Osmosis, Noble, Akash, dYdX Chain, and more.
 - **Arbitrum One `Multicall3` Scanner:** Scans Skip Go's ERC-20 catalog on Arbitrum (`42161`) in chunks with automatic fallback to core assets (`USDC`, `USDC.E`, `USDT`, `ARB`, `WETH`, `WBTC`).
 - **Cloudflare Subrequest Resilience:** Batches Cosmos balance calls in groups of **2 chains per Worker invocation** and pre-maps canonical Osmosis, Neutron, Cosmos Hub, and dYdX IBC denoms so no balance is silently dropped under Edge subrequest limits.
-- **Live Multichain Endpoint:** `POST https://hub.spidervault.app/api/multichain` accepts `{ addresses, evmAddress, btcAddress }` and returns structured balances, staking delegations, rewards, and APR estimates.
+- **Live Multichain Endpoint:** `POST https://hub.spidervault.app/api/multichain` accepts `{ addresses, evmAddress, btcAddress, piAddress }` and returns structured balances, staking delegations, rewards, and APR estimates.
+- **Edge Proxies:**
+  - `GET/POST /api/pi/*` — strict CORS-enabled proxy to Pi Network Horizon `28.0.1` (`api.mainnet.minepi.com`).
+  - `GET /api/market-oi?symbol=` — live aggregated USD Perps Open Interest from **Hyperliquid** and **OKX**.
+  - `GET /api/market-cg/{id}?mode=` — Edge-cached CoinGecko proxy (`detail`, `price`, `chart`) preventing browser `429` rate limits.

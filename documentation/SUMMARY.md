@@ -18,8 +18,9 @@
 ## Spider Vault Suite
 
 * [Spider Vault Wallet](spider-vault/wallet.md)
+* [Pi Network Integration](spider-vault/pi-network.md)
 * [Spider Hub (DEX, Perps & Portfolio)](spider-vault/spider-hub.md)
-* [Spider Scan (40+ Chain Explorer)](spider-vault/spider-scan.md)
+* [Spider Scan (41-Chain Explorer)](spider-vault/spider-scan.md)
 * [Spider API (OpenAPI 3.1.0)](spider-vault/spider-api.md)
 
 ## Developers

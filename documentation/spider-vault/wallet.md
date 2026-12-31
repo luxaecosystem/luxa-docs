@@ -1,16 +1,17 @@
 # Spider Vault Wallet
 
-**Spider Vault** ([spidervault.app](https://spidervault.app)) is a non-custodial multichain wallet engineered for **Cosmos IBC**, **EVM**, and **Bitcoin Native SegWit (`bc1q...`)**.
+**Spider Vault** ([spidervault.app](https://spidervault.app)) is a non-custodial multichain wallet engineered for **Cosmos IBC**, **EVM**, **Bitcoin Native SegWit (`bc1q...`)**, and **Pi Network (`G...`)**.
 
 - **Portal:** [spidervault.app](https://spidervault.app)
 - **Downloads:** [spidervault.app/get](https://spidervault.app/get) · [GitHub Releases](https://github.com/luxaecosystem/Spider-Vault)
-- **Platforms:** Chrome, Edge, Firefox, and Android.
+- **Platforms:** Chrome, Edge, Firefox (`v2.0.9`), and Android (`v2.0.6`).
 
 ## Supported Ecosystems
 
 - **Cosmos IBC:** Core mainnets (`LUXA L1` pinned at top, Cosmos Hub, Osmosis, Noble, Neutron, Celestia, Akash, Injective, Kava, dYdX Chain, Secret Network, GenesisL1, and more) plus **200+ Cosmos Directory** chains and an **`All Chains (incl. Unlisted)`** toggle.
 - **EVM:** Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, and Avalanche.
 - **Bitcoin:** Native SegWit (`bc1q...`).
+- **Pi Network (`PI`):** Pure-JS RFC 8032 `Ed25519` + `SLIP-0010` (`m/44'/314159'/0'`), live balance/reserve in **Overview**, Receive QR, `Payment` / `CreateAccount` / `MemoText` sending, and history links to `scan.spidervault.app/pi/tx/...`. See [Pi Network Integration](pi-network.md).
 
 ## Security Architecture
 
