@@ -24,14 +24,18 @@
 
 ## Global Gas & Fees Engine
 
-Transactions never get permanently stuck behind hardcoded gas limits:
+![Spider Vault Global Gas & Fees settings](../.gitbook/assets/gas-and-fees-settings.png)
 
-- **Automatic Simulation:** Default **`Auto · 1.45×`** simulation across Cosmos, IBC, LUXA CW20/Native, Skip Swap, and EVM.
-- **One-Shot Auto-Retry:** Automatically retries once if a node returns `out of gas` or `insufficient fee`.
-- **User Control:** Open **Settings → Advanced → Gas & Fees** to pick:
-  - Fee tiers: **Low (`0.85×`)**, **Average (`1.0×`)**, **High (`1.5×`)**
-  - Mode: **Auto (Simulate)** with custom multiplier (`1.15×–3.0×`) or **Custom Limit** presets (`250k`, `350k`, `500k`, `1M`)
-  - Saved globally under `spider_gas_settings_v1` with instant **Save** / **Reset**.
+Spider Vault gives you full control over gas and fees across **every chain and operation** (**Send, IBC Transfer, Swap, LUXA & EVM**) so transactions never get stuck behind rigid hardcoded limits:
+
+- **Fee Tier:** Choose between **Low (`0.85×`)**, **Average (`1.0×` default)**, and **High (`1.5×`)** priority fees.
+- **Gas Limit Mode:**
+  - **`Auto (Simulate)`** *(default)* — simulates every transaction on-chain before broadcasting and applies a customizable **Simulation Buffer (Multiplier)** with one-click presets (**`1.3×`**, **`1.45×`**, **`1.75×`**, **`2.0×`**, or custom value).
+  - **`Custom Limit`** — set an exact gas limit manually (`250k`, `350k`, `500k`, `1M`, or custom) when interacting with complex smart contracts.
+- **One-Shot Auto-Retry:** If a node underestimates gas and returns `out of gas` or `insufficient fee`, Spider Vault automatically retries once with a higher buffer.
+- **Instant Save & Reset:** Saved globally in the extension (`spider_gas_settings_v1`) via **Save Gas Settings**, with **Reset Default** available anytime.
+
+Open **Settings → Gas & Fees** to customize your setup.
 
 ## Built-In Cross-Chain Swaps & Grouped Balances
 
