@@ -1,5 +1,7 @@
 # Spider Vault Wallet
 
+![Spider Vault Wallet — Your Sovereign Multi-Chain Vault](../.gitbook/assets/spider-vault-wallet-header.jpg)
+
 **Spider Vault** ([spidervault.app](https://spidervault.app)) is a non-custodial multichain wallet that evolved from **Cosmos IBC** into a single unified vault for **Cosmos (`200+` chains)**, **EVM**, **Bitcoin Native SegWit (`bc1q...`)**, **THORChain (`thor1...`)**, and **Pi Network (`G...`)** — using one encrypted seed phrase across all networks.
 
 - **Portal:** [spidervault.app](https://spidervault.app)
