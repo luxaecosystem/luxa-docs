@@ -4,7 +4,7 @@
 
 - **Portal:** [spidervault.app](https://spidervault.app)
 - **Downloads:** [spidervault.app/get](https://spidervault.app/get) · [GitHub Releases](https://github.com/luxaecosystem/Spider-Vault)
-- **Platforms:** Chrome, Edge, Firefox (published `v2.0.9`; security hardening rolling out via `v2.0.13`), and Android (`v2.0.6`).
+- **Platforms:** Chrome, Edge, Firefox (published `v2.0.9`; **`v2.1.0`** adds Desktop-first **Scan & Pay + WalletConnect v2**), and Android (`v2.0.6`).
 
 ## One Wallet, Multiple Networks
 
@@ -13,6 +13,7 @@
 - **Bitcoin:** Native SegWit (`bc1q...`).
 - **THORChain:** Native `RUNE` (`thor1...`, coin type `931`).
 - **Pi Network (`PI`):** Pure-JS RFC 8032 `Ed25519` + `SLIP-0010` (`m/44'/314159'/0'`), live balance/reserve in **Overview**, Receive QR, `Payment` / `CreateAccount` / `MemoText` sending, and history links to `scan.spidervault.app/pi/tx/...`. See [Pi Network Integration](pi-network.md).
+- **Scan & Pay (QR & WalletConnect v2):** Read any QR directly from your open browser tab (`Scan Current Tab`, `Ctrl+V` paste, drag & drop, or optional camera) and pay **Coinbase Commerce, Porkbun, Uniswap, and 480+ WalletConnect dApps** directly from desktop Chrome, Edge, or Firefox. See [Scan & Pay (QR & WalletConnect v2)](scan-and-pay.md).
 
 ## Security Architecture
 

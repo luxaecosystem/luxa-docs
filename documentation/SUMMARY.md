@@ -18,6 +18,7 @@
 ## Spider Vault Suite
 
 * [Spider Vault Wallet](spider-vault/wallet.md)
+* [Scan & Pay (QR & WalletConnect v2)](spider-vault/scan-and-pay.md)
 * [Pi Network Integration](spider-vault/pi-network.md)
 * [Spider Hub (DEX, Perps & Portfolio)](spider-vault/spider-hub.md)
 * [Spider Scan (41-Chain Explorer)](spider-vault/spider-scan.md)
