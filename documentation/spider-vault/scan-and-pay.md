@@ -43,8 +43,8 @@ When a merchant or dApp displays a **WalletConnect (`wc:`)** QR code (*e.g., "Ot
 4. When the payment/signature prompt arrives (`eth_sendTransaction`, `personal_sign`, `eth_signTypedData_v4`), Spider Vault displays the **network, recipient (`To`), value, and method**.
 5. Enter your **PIN** to sign locally — your signature or transaction hash is sent straight back to the checkout page over WalletConnect.
 
-{% hint style="info" %}
-**One-time setup for `wc:` WalletConnect sessions:** Direct address and payment URI scanning works immediately with **zero configuration**. To pair WalletConnect v2 sessions (`wc:`), enter your free **Reown Project ID** from [cloud.reown.com](https://cloud.reown.com) once via **`WalletConnect v2 · Manage / Project ID`** inside the scanner modal.
+{% hint style="success" %}
+**Zero configuration required:** **Spider Vault `v2.1.0`** ships with the official **LUXA / Spider Vault WalletConnect v2 Project ID** pre-configured out of the box — direct address scanning, payment URIs, and **`wc:` checkout sessions** work immediately. Power users can optionally override the Project ID inside **`WalletConnect v2 · Manage / Project ID`**.
 {% endhint %}
 
 ---
