@@ -33,6 +33,6 @@ To customize gas manually across Cosmos, IBC, LUXA, Swap, and EVM:
 
 ## 4. Trade, Track & Explore
 
-- **Swap & Trade:** Open [hub.spidervault.app](https://hub.spidervault.app) to connect Spider Vault, view multichain markets, and execute swaps or perpetuals.
+- **Swap & Trade:** Open [hub.spidervault.app](https://hub.spidervault.app) to connect Spider Vault, view multichain markets, and execute swaps or spot orders on [spot.spidervault.app](https://spot.spidervault.app).
 - **Inspect Grouped Balances:** In the wallet panel on Spider Hub, click any multi-chain token row (`USDC`, `ATOM`, `LUXA`) to expand every native and `[IBC]` balance across Cosmos and EVM networks.
 - **Verify On-Chain Activity:** Visit [scan.spidervault.app/luxa](https://scan.spidervault.app/luxa) to inspect blocks, transactions, validators, proposals, and IBC relayers.

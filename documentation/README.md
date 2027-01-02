@@ -6,7 +6,7 @@
 
 **Sovereign Layer-1 Architecture. Unified Multichain Infrastructure. True Self-Custody.**
 
-LUXA Ecosystem began as **`luxa-1`** — a sovereign Proof-of-Stake Layer-1 blockchain built on **Cosmos SDK `v0.50.15`**, **CometBFT `0.38.26`**, and **CosmWasm (`wasmd v0.50.0`)** — and evolved into a unified multichain suite through **Spider Vault** (**Wallet · Hub · Perps · Scan · API**).
+LUXA Ecosystem began as **`luxa-1`** — a sovereign Proof-of-Stake Layer-1 blockchain built on **Cosmos SDK `v0.50.15`**, **CometBFT `0.38.26`**, and **CosmWasm (`wasmd v0.50.0`)** — and evolved into a unified multichain suite through **Spider Vault** (**Wallet · Hub · Spot · Scan · API**).
 
 ## From Cosmos to Every Chain
 
@@ -17,7 +17,7 @@ Spider Vault started inside the **Cosmos IBC** ecosystem and expanded into a sin
 - **Bitcoin & THORChain:** Native SegWit (`bc1q...`) and cross-chain `RUNE` (`thor1...`).
 - **Pi Network (`pi-mainnet`):** Full client-side `Ed25519` / `SLIP-0010` wallet integration (`G...`), live Horizon proxy, and **41st mainnet** on Spider Scan — making Spider Vault one of the most versatile self-custodial wallets connecting Cosmos, EVM, Bitcoin, and Pi Network in one place.
 - **Scan To Pay (QR & WalletConnect v2):** Desktop-first 3-layer QR scanner (**DOM · Screen Capture · `Ctrl+V`**) with built-in **WalletConnect v2** — pay Coinbase Commerce, Porkbun, and 480+ dApps directly from Chrome, Edge, or Firefox without a phone or webcam.
-- **On-Chain Crypto & TradFi Perpetuals:** Dedicated **`perps.spidervault.app`** terminal (**242** markets including **S&P 500 `50x`**, **Nasdaq 100 `30x`**, **Nvidia**, **Tesla**, **Gold**, **Silver**, **Crude Oil** via Hyperliquid HIP-3) plus **dYdX v4** connected directly to the same wallet.
+- **On-Chain Spot Orderbook:** Dedicated **`spot.spidervault.app`** terminal with live order books, `Limit` & `Market` orders, zero gas on orders, and direct wallet self-custody — zero leverage and zero funding rates.
 
 {% hint style="warning" %}
 Always verify official domains at [luxaecosystem.xyz/official-verification.html](https://luxaecosystem.xyz/official-verification.html). The LUXA / Spider Vault team will **never** ask for your seed phrase or private keys, and will never DM you first with offers.
@@ -32,7 +32,7 @@ Every product below is live in production:
 | **LUXA Ecosystem** | [luxaecosystem.xyz](https://luxaecosystem.xyz) | Official Layer-1 portal, genesis file & verification |
 | **Spider Vault** | [spidervault.app](https://spidervault.app) | Non-custodial wallet for Cosmos IBC, EVM, Bitcoin, THORChain & Pi Network |
 | **Spider Hub** | [hub.spidervault.app](https://hub.spidervault.app) | Multichain swap terminal, portfolio, staking & status |
-| **Spider Perps** | [perps.spidervault.app](https://perps.spidervault.app) | Standalone on-chain perpetuals interface with live order books |
+| **Spider Spot** | [spot.spidervault.app](https://spot.spidervault.app) | Standalone on-chain spot orderbook interface with live order books |
 | **Spider Portfolio** | [hub.spidervault.app/portfolio](https://hub.spidervault.app/portfolio) | Multichain portfolio & staking dashboard |
 | **Spider Status** | [hub.spidervault.app/status](https://hub.spidervault.app/status) | Live network and multi-source pricing health monitor |
 | **Spider Scan** | [scan.spidervault.app](https://scan.spidervault.app) | **41-mainnet** block explorer, Watchlist & Scalar-style Chain Info |

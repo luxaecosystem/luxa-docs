@@ -20,8 +20,7 @@
 * [Spider Vault Wallet](spider-vault/wallet.md)
 * [Scan & Pay (QR & WalletConnect v2)](spider-vault/scan-and-pay.md)
 * [Pi Network Integration](spider-vault/pi-network.md)
-* [Spider Hub (DEX, Perps & Portfolio)](spider-vault/spider-hub.md)
-* [TradFi Perps & S&P 500 (HIP-3)](spider-vault/spider-perps-tradfi.md)
+* [Spider Hub (DEX, Spot & Portfolio)](spider-vault/spider-hub.md)
 * [Spider Scan (41-Chain Explorer)](spider-vault/spider-scan.md)
 * [Spider API (OpenAPI 3.1.0)](spider-vault/spider-api.md)
 

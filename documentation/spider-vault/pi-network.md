@@ -25,7 +25,7 @@
 | **Minimum New Account** | `0.98 PI` (`2 × base_reserve`) |
 | **Upstream Horizon** | `https://api.mainnet.minepi.com` |
 | **Edge CORS Proxy** | `https://hub.spidervault.app/api/pi` |
-| **Market Data** | CoinGecko `pi-network` (via `/api/market-cg/pi-network`) + real OKX Perps OI (via `/api/market-oi?symbol=PI`) |
+| **Market Data** | CoinGecko `pi-network` (via `/api/market-cg/pi-network`) + live market data (via `/api/market-oi?symbol=PI`) |
 
 ---
 
@@ -56,7 +56,7 @@ Available for **Chrome**, **Edge**, and **Firefox**.
 
 Pi Network is indexed as the **41st mainnet** on [scan.spidervault.app](https://scan.spidervault.app):
 
-- **Overview (`/pi`):** Live KPIs (latest ledger, protocol version, base fee, reserve), **CoinGecko-style Market Card** (price, 24h range, MCap, FDV, 24h volume, real **OKX Perps Open Interest**, supply metrics, and live **Watchlist** backed by Supabase), plus recent ledgers and transactions.
+- **Overview (`/pi`):** Live KPIs (latest ledger, protocol version, base fee, reserve), **CoinGecko-style Market Card** (price, 24h range, MCap, FDV, 24h volume, live **Open Interest**, supply metrics, and live **Watchlist** backed by Supabase), plus recent ledgers and transactions.
 - **Ledgers (`/pi/ledgers`, `/pi/ledger/:seq`):** Full ledger browsing and detail view.
 - **Transactions (`/pi/txs`, `/pi/tx/:hash`):** Operation decoding (`payment`, `create_account`, memos, fees, envelopes).
 - **Accounts (`/pi/account/:addr`):** Instant `G...` search from the global header, live balance, reserve, and history.
@@ -75,7 +75,7 @@ Because `api.mainnet.minepi.com` does not return `Access-Control-Allow-Origin` h
 # Fetch live Pi Network Horizon root metadata
 curl -s https://hub.spidervault.app/api/pi/root
 
-# Fetch live real OKX Open Interest for PI perpetuals
+# Fetch live market Open Interest for PI
 curl -s "https://hub.spidervault.app/api/market-oi?symbol=PI"
 
 # Fetch Edge-cached CoinGecko market details for Pi Network

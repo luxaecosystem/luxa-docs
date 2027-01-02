@@ -17,11 +17,11 @@
 | Host | Endpoint | Purpose |
 | :--- | :--- | :--- |
 | `api.spidervault.app` | `GET /v1/networks?ecosystem=` | Filter `all`, `cosmos`, `evm`, `bitcoin`, or `pi` |
-| `api.spidervault.app` | `GET /v1/info` | Wallet metadata (`v2.0.9`), Pi specs, links (`perps.spidervault.app`) |
+| `api.spidervault.app` | `GET /v1/info` | Wallet metadata, Pi specs, links (`spot.spidervault.app`) |
 | `api.spidervault.app` | `GET /v1/releases` | Chrome, Edge, Firefox & Android APK download metadata |
 | `hub.spidervault.app` | `GET /api/pi/{path}` | Strict CORS-enabled allowlist proxy to Pi Horizon `28.0.1` |
 | `hub.spidervault.app` | `POST /api/pi/transactions` | Broadcast client-signed Pi Network XDR envelope |
-| `hub.spidervault.app` | `GET /api/market-oi?symbol=` | Real aggregated Perps Open Interest (**Hyperliquid + OKX**) |
+| `hub.spidervault.app` | `GET /api/market-oi?symbol=` | Live aggregated market Open Interest |
 | `hub.spidervault.app` | `GET /api/market-cg/{id}` | Edge-cached CoinGecko proxy (`mode=detail\|price\|chart`) |
 
 ## Quick Example
@@ -32,7 +32,7 @@ Fetch the live OpenAPI schema:
 curl -s https://api.spidervault.app/openapi.json | head -n 40
 ```
 
-Query Pi Network metadata, real Perps OI, and Edge-cached CoinGecko data:
+Query Pi Network metadata, market data, and Edge-cached CoinGecko data:
 
 ```bash
 curl -s "https://api.spidervault.app/v1/networks?ecosystem=pi"

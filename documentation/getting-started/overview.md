@@ -23,7 +23,7 @@ Each network keeps its **exact native cryptography and address format** — Cosm
    A unified multichain user experience covering **Cosmos IBC**, **EVM** (Ethereum, Arbitrum One, Optimism, Base, Polygon, BNB Chain, Avalanche), **Bitcoin Native SegWit (`bc1q...`)**, **THORChain (`thor1...`)**, and **Pi Network (`G...`)**:
    - **Wallet** (`spidervault.app`) — Browser extensions (Chrome, Edge, Firefox) and Android releases.
    - **Hub** (`hub.spidervault.app`) — Trading terminal, cross-chain swaps, smart Pi Network Overview, multichain portfolio, and status page.
-   - **Perps** (`perps.spidervault.app`) — Standalone on-chain perpetuals interface linked directly to Spider Hub.
+   - **Spot** (`spot.spidervault.app`) — Standalone on-chain spot orderbook interface linked directly to Spider Hub.
    - **Scan** (`scan.spidervault.app`) — Multi-chain explorer spanning **41 mainnets** (including Pi Network) with Watchlist, staking, governance, IBC relayers, and Scalar Chain Info references.
    - **API** (`api.spidervault.app`) — OpenAPI 3.1.0 (`v1.2.0`) documentation rendered via Scalar API Reference.
 

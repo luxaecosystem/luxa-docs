@@ -17,7 +17,7 @@ Every transaction opens a clean, instant inspector built for both everyday users
 ## Key Features
 
 - **Mainnet-First Navigation:** Opens directly on mainnet networks with clean short testnet labels and custom `MAINNET` / `TESTNET` badges in the sidebar.
-- **Token Market Card:** CoinGecko-style market panel powered by Spider Hub's Edge-cached proxy (`/api/market-cg/{id}`), live aggregated **Perps Open Interest** (**Hyperliquid + OKX** via `/api/market-oi`), supply stats, and a real **Watchlist** counter backed by Supabase RLS.
+- **Token Market Card:** CoinGecko-style market panel powered by Spider Hub's Edge-cached proxy (`/api/market-cg/{id}`), live market data via `/api/market-oi`, supply stats, and a real **Watchlist** counter backed by Supabase RLS.
 - **Pi Network Explorer (`/pi`):** Dedicated ledgers, transactions, `G...` accounts, and Scalar-style `/pi/info` backed by the Horizon `28.0.1` Edge proxy. See [Pi Network Integration](pi-network.md).
 - **Pro Blocks Explorer (`/:chain/blocks`):** Displays comma-formatted block heights, uppercase HEX hashes, real circular **validator avatars + clickable monikers** (resolved via `SHA-256(consensus_pubkey)`), TX counts, human-readable relative times, **`Go to height`** jump input, and 8-second auto-refresh.
 - **Scalar-Style Chain Info (`/:chain/info`):** Two-column API & network reference matching `api.spidervault.app`:

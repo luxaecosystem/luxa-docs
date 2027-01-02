@@ -13,7 +13,7 @@ Always double-check URLs at [luxaecosystem.xyz/official-verification.html](https
 - **Spider Vault Portal:** [https://spidervault.app](https://spidervault.app)
 - **Spider Vault Download:** [https://spidervault.app/get](https://spidervault.app/get)
 - **Spider Hub:** [https://hub.spidervault.app](https://hub.spidervault.app)
-- **Spider Perps:** [https://perps.spidervault.app](https://perps.spidervault.app)
+- **Spider Spot:** [https://spot.spidervault.app](https://spot.spidervault.app)
 - **Spider Portfolio:** [https://hub.spidervault.app/portfolio](https://hub.spidervault.app/portfolio)
 - **Spider Status:** [https://hub.spidervault.app/status](https://hub.spidervault.app/status)
 - **Spider Scan:** [https://scan.spidervault.app](https://scan.spidervault.app)
